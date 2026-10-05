@@ -25,19 +25,16 @@ export const metadata: Metadata = {
     "Next-gen pharmaceutical water engineering",
     "Ravion Water Tech Jeedimetla Hyderabad"
   ].join(", "),
+   icons: {
+    icon: [
+      { url: "/images/favicon.png", type: "image/png" },
+    ],
+    apple: "/images/favicon.png",
+    shortcut: "/images/favicon.png",
+  },
   alternates: {
     canonical: "https://ravionwater.in",
   },
-    // Favicon
-  icons: {
-    icon: "/favicon.ico",
-  },
-
-  // Google Search Console verification
-  verification: {
-    google: "d99qIEK7FRoKTxXZQ1CnU45uxBdNN-Midq31OuyIr5o",
-  },
-};
 };
 
 export default function RootLayout({

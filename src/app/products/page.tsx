@@ -31,7 +31,7 @@ export default function ProductsPage() {
         "Chemical-free hot water sanitization (up to 85°C)"
       ],
       specs: ["USP/EP PW Quality", "TOC < 500 ppb", "Conductivity < 1.3 µS/cm"],
-      image: "/images/PW Generation System.jpeg",
+      image: "/images/RO-EDI System.png",
       category: "PWG Systems"
     },
     {

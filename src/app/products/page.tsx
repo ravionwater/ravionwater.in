@@ -83,7 +83,7 @@ export default function ProductsPage() {
         "Rapid response variable feed water controls"
       ],
       specs: ["EN 285 Compliant", "Dryness Fraction > 0.9", "Sterile & Pyrogen-Free"],
-      image: "/images/psg_system.png",
+      image: "/images/Pure Steam Generator.png",
       category: "PSG"
     },
     {

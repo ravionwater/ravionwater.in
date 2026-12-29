@@ -57,7 +57,7 @@ export default function ProductsPage() {
         "Integrated degassing column for non-condensable gases"
       ],
       specs: ["USP/EP WFI Quality", "Endotoxin < 0.25 EU/ml", "Conductivity < 1.1 µS/cm"],
-      image: "/images/wfi_system.png",
+      image: "/images/Multi-Column Distillation Plants (WFI).png",
       category: "MCDP"
     },
     {

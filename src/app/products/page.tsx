@@ -70,7 +70,7 @@ export default function ProductsPage() {
         "Sub-cooled loop configuration for points-of-use"
       ],
       specs: ["SS 316L EP Finish", "ASME IX Welded", "Full Borescope Logs"],
-      image: "/images/WFI Distribution.JPG",
+      image: "/images/WFI Storage & Distribution System.png",
       category: "WFI Distribution"
     },
     {

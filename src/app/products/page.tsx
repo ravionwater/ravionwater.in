@@ -96,7 +96,7 @@ export default function ProductsPage() {
         "Point-of-use sample cooling stations"
       ],
       specs: ["High Pressure Rated", "ASME BPE Fittings", "EPDM/PTFE Seals"],
-      image: "/images/system2.jpg",
+      image: "/images/Pure Steam Distribution System.png",
       category: "Pure Steam"
     },
     {

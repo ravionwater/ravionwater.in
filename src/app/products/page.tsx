@@ -109,7 +109,7 @@ export default function ProductsPage() {
         "Automated backwash and regeneration cycles"
       ],
       specs: ["Raw Water Treatment", "FRP/SS Vessels", "Auto-Control Valves"],
-      image: "/images/Pretreatment Systems.JPG",
+      image: "/images/Pretreatment Systems.png",
       category: "Pretreatment"
     },
     {

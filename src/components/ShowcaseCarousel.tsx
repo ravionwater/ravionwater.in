@@ -83,7 +83,7 @@ export default function ShowcaseCarousel() {
       title: "Process Vessels",
       subtitle: "Hygienic Membrane Filtration Housing",
       category: "Distribution Loops",
-      imageSrc: "/images/gallery_2.png",
+      imageSrc: "/images/Process Vessel.png",
       description: "Custom storage vessels, mixing tanks, and pressure reactors designed and fabricated under sterile standards.",
       specs: ["SS 316L electropolished", "Ra < 0.4 µm finish", "ASME VIII Standard"],
       features: [

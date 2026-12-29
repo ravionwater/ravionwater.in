@@ -44,7 +44,7 @@ export default function ProductsPage() {
         "Ozone sanitization with online TOC/O3 monitoring"
       ],
       specs: ["Zero Dead-Legs", "Continuous UV Dosing", "ASME BPE Standard"],
-      image: "/images/PW Distribution.jpg",
+      image: "/images/PW Storage & Distribution System.png",
       category: "PW Distribution"
     },
     {

@@ -122,7 +122,7 @@ export default function ProductsPage() {
         "PLC control with validation log printouts"
       ],
       specs: ["Mobile/Stationary", "Double Tube-Sheet", "Sanitary Pumps"],
-      image: "/images/CIP SIP Systems.jpg",
+      image: "/images/CIP SIP Skids.png",
       category: "CIP/SIP Systems"
     },
     {

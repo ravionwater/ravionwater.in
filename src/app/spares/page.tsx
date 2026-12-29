@@ -96,7 +96,7 @@ export default function SparesPage() {
         "High silica and boron rejection characteristics"
       ],
       specs: ["RO Membranes", "EDI cells", "Hot-Water Sanitizable"],
-      image: "/images/membranes_edi.png",
+      image: "/images/EDI Module.png",
       category: "EDI"
     },
     {

@@ -135,7 +135,7 @@ export default function ProductsPage() {
         "ASME Sec VIII pressure code compliance option"
       ],
       specs: ["SS 316L electropolished", "Ra < 0.4 µm finish", "ASME VIII Standard"],
-      image: "/images/sd.jpg",
+      image: "/images/Process Vessel.png",
       category: "Process Vessels"
     }
   ];

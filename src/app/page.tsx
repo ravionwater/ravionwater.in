@@ -126,7 +126,7 @@ export default function Home() {
                   {/* Clean High-Definition Image Container */}
                   <div className="relative w-20 h-20 sm:w-24 sm:h-24 bg-white rounded-xl p-1.5 shadow-lg border border-white/10 flex items-center justify-center flex-shrink-0 ml-3">
                     <Image
-                      src="/images/system1.jpg"
+                      src="/images/RO-EDI System.png"
                       alt="Ravion High Purity Systems"
                       width={96}
                       height={96}

@@ -27,7 +27,7 @@ export default function ShowcaseCarousel() {
       title: "Purified Water (PW) Systems",
       subtitle: "RO + EDI Generation & Distribution",
       category: "PW Systems",
-      imageSrc: "/images/pw_system.png",
+      imageSrc: "/images/RO-EDI System.png",
       description: "Double pass Reverse Osmosis (RO) with Electro-Deionization (EDI) for chemical-free Purified Water generation.",
       specs: ["USP/EP PW Quality", "Conductivity < 1.3 µS/cm", "TOC < 500 ppb", "ASME BPE Standard"],
       features: [
@@ -39,15 +39,15 @@ export default function ShowcaseCarousel() {
     {
       id: 2,
       title: "Water for Injection (WFI) Systems",
-      subtitle: "Multi-Effect & Vapor Compression Distillation",
+      subtitle: "Multi-Column Distillation Plants (WFI)",
       category: "WFI Systems",
-      imageSrc: "/images/wfi_system.png",
+      imageSrc: "/images/Multi-Column Distillation Plants (WFI).png",
       description: "Produces high purity sterile water with multi-stage pyrogen and endotoxin reduction.",
       specs: ["Endotoxin < 0.25 EU/ml", "USP/EP WFI Compliant", "SS 316L EP Finish", "GAMP 5 Automation"],
       features: [
-        "Vapor compression and multi-effect thermal distillation plant.",
-        "Double tube-sheet design for feed water preheaters to prevent cross-contamination.",
-        "High efficiency operation reducing utilities consumption."
+        "Multi-effect energy efficient design (up to 8 columns).",
+        "Double tube-sheet exchangers for cross-contamination safety.",
+        "Integrated degassing column for non-condensable gases."
       ]
     },
     {
@@ -55,7 +55,7 @@ export default function ShowcaseCarousel() {
       title: "Pure Steam Generators (PSG)",
       subtitle: "Saturated Pure Steam for Sterilization & SIP",
       category: "Pure Steam",
-      imageSrc: "/images/psg_system.png",
+      imageSrc: "/images/Pure Steam Generator.png",
       description: "Generates sterile, dry saturated steam complying with EN 285 standards for autoclaves and SIP sanitization.",
       specs: ["Non-Condensables < 3.5%", "Dryness Fraction > 0.9", "EN 285 Standard", "IQ/OQ Documentation"],
       features: [
@@ -80,16 +80,16 @@ export default function ShowcaseCarousel() {
     },
     {
       id: 5,
-      title: "Sanitary Filtration Unit",
+      title: "Process Vessels",
       subtitle: "Hygienic Membrane Filtration Housing",
       category: "Distribution Loops",
       imageSrc: "/images/gallery_2.png",
-      description: "Ultra-filtration membrane multi-cartridge housing assembly for bacteria and particle retention.",
-      specs: ["Bacteria Retention", "0.22 Micron Filters", "EP Finish MOC"],
+      description: "Custom storage vessels, mixing tanks, and pressure reactors designed and fabricated under sterile standards.",
+      specs: ["SS 316L electropolished", "Ra < 0.4 µm finish", "ASME VIII Standard"],
       features: [
-        "Hygienic mirror-polished sanitary surface finish.",
-        "Integrated integrity testing ports.",
-        "Compatible with CIP/SIP sanitization cycles."
+        "Jacketed and insulated vessels with cladding.",
+        "Sanitary magnetic stirrer integration option.",
+        "ASME Sec VIII pressure code compliance option."
       ]
     },
     {
@@ -97,7 +97,7 @@ export default function ShowcaseCarousel() {
       title: "Distribution Piping Loop",
       subtitle: "High Purity Storage & Distribution Loop",
       category: "Distribution Loops",
-      imageSrc: "/images/piping_loop.png",
+      imageSrc: "/images/PW Storage & Distribution System.png",
       description: "Orbital-welded 316L stainless steel loop system for continuous high-purity water circulation.",
       specs: ["Orbital Welded", "SS 316L EP Finish", "ASME BPE Standard"],
       features: [
